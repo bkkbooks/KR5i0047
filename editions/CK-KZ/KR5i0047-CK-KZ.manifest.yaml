@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0047/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0047/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 同參經
+  date: '2015-08-29 17:52:45.882950'
+  source:
+    repository: kanripo
+    path: KR5i0047
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0047_001-CK-KZ.yaml, hash: 'sha256:b7b9aeded2251191f3d0d35c7b2748f5027a52fba9966da93a72c8bdff5307a3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0047_001-CK-KZ.markers.yaml, hash: 'sha256:fb9a2d21dda788aa57a50712aeb8438181ecfe398bf5436855a830aca9a850f6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0047_01p001a
+    span:
+    - body
+    - 0
+    - 27486
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:05e209d02b341b6f99f2ea4ab78f177aab6b1b14771a7f098044f13da3c0fcf9
